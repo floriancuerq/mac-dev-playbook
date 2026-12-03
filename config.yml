@@ -1,0 +1,19 @@
+---
+# Overrides on top of default.config.yml. Only install apps from ./Brewfile.
+configure_dotfiles: false
+configure_osx: false
+configure_terminal: false
+
+homebrew_use_brewfile: true
+homebrew_brewfile_dir: "{{ playbook_dir }}"
+homebrew_installed_packages: []
+homebrew_cask_apps: []
+
+# Dock (via dockutil). Items are appended at the end unless `pos` is set.
+configure_dock: true
+dockitems_remove: []
+dockitems_persist:
+  - name: "iTerm"
+    path: "/Applications/iTerm.app/"
+  - name: "Visual Studio Code"
+    path: "/Applications/Visual Studio Code.app/"

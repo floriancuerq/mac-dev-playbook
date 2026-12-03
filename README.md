@@ -6,6 +6,17 @@
 
 This playbook installs and configures most of the software I use on my Mac for web and software development. Some things in macOS are slightly difficult to automate, so I still have a few manual installation steps, but at least it's all documented here.
 
+## My setup
+
+Only installs the apps in [`Brewfile`](Brewfile); dotfiles, macOS settings and Terminal theme are off (see `config.yml`).
+
+```sh
+ansible-galaxy install -r requirements.yml
+ansible-playbook main.yml --ask-become-pass   # enter your Mac password
+```
+
+Add an app: `cask "name"` in `Brewfile`. Dock layout: `dockitems_*` in `config.yml`.
+
 ## Installation
 
   1. Ensure Apple's command line tools are installed (`xcode-select --install` to launch the installer).
