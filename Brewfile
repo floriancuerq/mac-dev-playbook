@@ -20,6 +20,8 @@ cask "iterm2"
 cask "firefox"
 # Docker Desktop (containers)
 cask "docker-desktop"
+# Home Assistant companion app
+cask "home-assistant"
 # Mac App Store CLI (needed for the mas entries below)
 brew "mas"
 # WireGuard VPN client (official app is only on the Mac App Store)
